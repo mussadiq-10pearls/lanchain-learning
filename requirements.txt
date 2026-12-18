@@ -33,3 +33,8 @@ deepagents
 python-dotenv
 tiktoken
 pytest
+
+# decision making
+typesafe-sdk
+openai
+langchain-typesafe[experimental]
