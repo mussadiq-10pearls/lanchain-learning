@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+langchain-tavily
+python-dotenv
+requests
+beautifulsoup4
+pypdf
+pytest

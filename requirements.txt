@@ -1,0 +1,35 @@
+
+# Core LangChain and LangGraph
+langchain
+langgraph
+langchain-text-splitters
+
+# Model providers
+langchain-openai
+langchain-groq
+langchain-ollama
+
+# Vector databases
+langchain-chroma
+langchain-pinecone
+chromadb
+
+# Search and web integrations
+langchain-tavily
+tavily-python
+requests
+beautifulsoup4
+
+# Document processing
+pypdf
+
+# MCP support
+langchain[mcp]
+
+# Deep Agents
+deepagents
+
+# Utilities
+python-dotenv
+tiktoken
+pytest
