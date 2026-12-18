@@ -12,6 +12,7 @@ The projects are primarily learning examples rather than a single deployable app
 | `reflection_agent_section14/` | Reflection | A draft is critiqued and revised up to a fixed revision limit |
 | `reflexion_agent_section15/` | Research reflexion | Structured answers are reflected on, researched with Tavily, and revised |
 | `agentic_rag_section16/` | Agentic RAG | PDFs are retrieved from Chroma, graded for relevance, and supplemented with web search |
+| `mcp-section18/` | MCP | An MCP server exposes employee tools, resources, and prompts to a LangChain agent |
 
 ## Repository layout
 
